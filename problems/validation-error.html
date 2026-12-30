@@ -1,1 +1,62 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validation Error | Organio API</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <h1>Organio API</h1>
+        <p>Error Reference / Validation Error</p>
+    </header>
+
+    <main>
+        <h2>400 - Validation Error</h2>
+
+        <p>
+            The request contains invalid data.
+            One or more validation rules have not been satisfied.
+        </p>
+
+        <h3>Common Causes</h3>
+
+        <ul>
+            <li>Required fields are missing.</li>
+            <li>Email address has an invalid format.</li>
+            <li>Password does not meet security requirements.</li>
+            <li>Input values do not satisfy validation rules.</li>
+        </ul>
+
+        <h3>How to Resolve</h3>
+
+        <p>
+            Check the errors object in the API response.
+            Each property represents a field containing
+            one or more validation errors.
+        </p>
+
+        <h3>Example Response</h3>
+
+        <pre>
+{
+  "type": "https://omeruren.github.io/organio-docs/problems/validation-error.html",
+  "title": "Validation failed",
+  "status": 400,
+  "errors": {
+    "Email": [
+      "Email is required."
+    ],
+    "Password": [
+      "Password must be at least 8 characters."
+    ]
+  }
+}
+        </pre>
+
+        <a href="../index.html">← Back to Documentation</a>
+    </main>
+</body>
+</html>

@@ -1,1 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internal Server Error | Organio API</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <h1>Organio API</h1>
+        <p>Error Reference / Internal Server Error</p>
+    </header>
+    <main>
+        <h2>500 - Internal Server Error</h2>
+        <p>The server encountered an unexpected condition and could not complete the request. This response does not expose internal exception details.</p>
 
+        <h3>Common Causes</h3>
+        <ul>
+            <li>An unexpected application error occurred.</li>
+            <li>A dependent service or database operation failed.</li>
+            <li>An unhandled condition interrupted request processing.</li>
+            <li>A temporary infrastructure issue affected the API.</li>
+        </ul>
+
+        <h3>How to Resolve</h3>
+        <ul>
+            <li>Retry the request after a short interval if the operation is safe to retry.</li>
+            <li>Keep the <code>traceId</code> from the response.</li>
+            <li>Provide the trace ID, request path, and approximate time to the API support team.</li>
+            <li>Do not include passwords, access tokens, or other secrets in support requests.</li>
+        </ul>
+
+        <h3>Example Response</h3>
+        <pre>{
+  "type": "https://omeruren.github.io/organio-docs/problems/internal-server-error.html",
+  "title": "Internal Server Error",
+  "status": 500,
+  "instance": "/api/orders",
+  "traceId": "00-...",
+  "timestamp": "2026-12-30T12:00:00Z"
+}</pre>
+
+        <a href="../index.html">← Back to Documentation</a>
+    </main>
+</body>
+</html>

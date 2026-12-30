@@ -1,1 +1,48 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resource Not Found | Organio API</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <h1>Organio API</h1>
+        <p>Error Reference / Resource Not Found</p>
+    </header>
+    <main>
+        <h2>404 - Resource Not Found</h2>
+        <p>The requested resource could not be found. The resource may not exist, may have been deleted, or may not be available at the requested address.</p>
+
+        <h3>Common Causes</h3>
+        <ul>
+            <li>The requested resource ID does not exist.</li>
+            <li>The resource has been deleted or is no longer available.</li>
+            <li>The request URL or route is incorrect.</li>
+            <li>The resource is not available in the current context.</li>
+        </ul>
+
+        <h3>How to Resolve</h3>
+        <ul>
+            <li>Verify the request URL and route.</li>
+            <li>Check that the resource identifier is correct.</li>
+            <li>Confirm that the resource has not been deleted.</li>
+            <li>If the resource should exist, check the relevant application data.</li>
+        </ul>
+
+        <h3>Example Response</h3>
+        <pre>{
+  "type": "https://omeruren.github.io/organio-docs/problems/not-found.html",
+  "title": "Resource not found",
+  "status": 404,
+  "detail": "The requested resource was not found.",
+  "instance": "/api/products/123",
+  "traceId": "00-..."
+}</pre>
+
+        <a href="../index.html">← Back to Documentation</a>
+    </main>
+</body>
+</html>

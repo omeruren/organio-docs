@@ -1,1 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error Reference | Organio API</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <h1>Organio API</h1>
+        <p>Error Reference</p>
+    </header>
+
+    <main>
+        <h2>HTTP Error Reference</h2>
+        <p>
+            This section describes the standard error responses returned by the
+            Organio API, their common causes, and the steps that can be taken
+            to resolve them.
+        </p>
+
+        <section class="error-list">
+            <a href="validation-error.html"><span>400</span>Validation Error</a>
+            <a href="forbidden.html"><span>403</span>Forbidden</a>
+            <a href="not-found.html"><span>404</span>Resource Not Found</a>
+            <a href="business-rule.html"><span>409</span>Business Rule Conflict</a>
+            <a href="internal-server-error.html"><span>500</span>Internal Server Error</a>
+        </section>
+
+        <h3>Understanding an error response</h3>
+        <p>
+            Organio API error responses follow the Problem Details format.
+            The <code>type</code> property identifies the problem documentation
+            page, while <code>status</code> contains the HTTP status code.
+            The <code>errors</code> property may be present for validation
+            failures. The <code>traceId</code> can help correlate a failed
+            request with server-side logs.
+        </p>
+
+        <p>
+            For security reasons, internal exception details may not be
+            included in responses returned by production environments.
+        </p>
+
+        <a href="../index.html">← Back to Documentation Home</a>
+    </main>
+
+    <footer>
+        <p>Organio API Documentation</p>
+    </footer>
+</body>
+</html>
 
