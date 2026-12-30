@@ -3,42 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Internal Server Error | Organio API</title>
+    <title>Business Rule Conflict | Organio API</title>
     <link rel="stylesheet" href="../style.css">
 </head>
 <body>
     <header>
         <h1>Organio API</h1>
-        <p>Error Reference / Internal Server Error</p>
+        <p>Error Reference / Business Rule Conflict</p>
     </header>
     <main>
-        <h2>500 - Internal Server Error</h2>
-        <p>The server encountered an unexpected condition and could not complete the request. This response does not expose internal exception details.</p>
+        <h2>409 - Business Rule Conflict</h2>
+        <p>The request is valid in terms of its structure, but it conflicts with a business rule or the current state of the resource.</p>
 
         <h3>Common Causes</h3>
         <ul>
-            <li>An unexpected application error occurred.</li>
-            <li>A dependent service or database operation failed.</li>
-            <li>An unhandled condition interrupted request processing.</li>
-            <li>A temporary infrastructure issue affected the API.</li>
+            <li>The requested operation is not allowed in the resource's current state.</li>
+            <li>A business constraint prevents the operation.</li>
+            <li>The operation would create a duplicate or conflicting record.</li>
+            <li>A resource cannot be changed or removed because of related data or workflow rules.</li>
         </ul>
 
         <h3>How to Resolve</h3>
         <ul>
-            <li>Retry the request after a short interval if the operation is safe to retry.</li>
-            <li>Keep the <code>traceId</code> from the response.</li>
-            <li>Provide the trace ID, request path, and approximate time to the API support team.</li>
-            <li>Do not include passwords, access tokens, or other secrets in support requests.</li>
+            <li>Read the response detail, when provided, for the specific business rule.</li>
+            <li>Refresh the resource and check its current state.</li>
+            <li>Adjust the request to satisfy the applicable business rules.</li>
+            <li>Do not repeatedly submit the same request without changing the conflicting condition.</li>
         </ul>
 
         <h3>Example Response</h3>
         <pre>{
-  "type": "https://omeruren.github.io/organio-docs/problems/internal-server-error.html",
-  "title": "Internal Server Error",
-  "status": 500,
-  "instance": "/api/orders",
-  "traceId": "00-...",
-  "timestamp": "2026-12-30T12:00:00Z"
+  "type": "https://omeruren.github.io/organio-docs/problems/business-rule.html",
+  "title": "Conflict",
+  "status": 409,
+  "detail": "The operation conflicts with a business rule.",
+  "instance": "/api/orders/123/cancel",
+  "traceId": "00-..."
 }</pre>
 
         <a href="../index.html">← Back to Documentation</a>

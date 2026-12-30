@@ -3,46 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Forbidden | Organio API</title>
+    <title>Internal Server Error | Organio API</title>
     <link rel="stylesheet" href="../style.css">
 </head>
 <body>
     <header>
         <h1>Organio API</h1>
-        <p>Error Reference / Forbidden</p>
+        <p>Error Reference / Internal Server Error</p>
     </header>
     <main>
-        <h2>403 - Forbidden</h2>
-        <p>The server understood the request, but the authenticated user does not have permission to perform the requested operation.</p>
+        <h2>500 - Internal Server Error</h2>
+        <p>The server encountered an unexpected condition and could not complete the request. This response does not expose internal exception details.</p>
 
         <h3>Common Causes</h3>
         <ul>
-            <li>The user does not have the required role or permission.</li>
-            <li>The operation is restricted to a different user type.</li>
-            <li>The user is attempting to access a resource outside their permitted scope.</li>
-            <li>An authorization policy rejected the request.</li>
+            <li>An unexpected application error occurred.</li>
+            <li>A dependent service or database operation failed.</li>
+            <li>An unhandled condition interrupted request processing.</li>
+            <li>A temporary infrastructure issue affected the API.</li>
         </ul>
 
         <h3>How to Resolve</h3>
         <ul>
-            <li>Sign in with an account that has the required permissions.</li>
-            <li>Check the endpoint's authorization requirements.</li>
-            <li>Verify that the account has the correct role and permissions.</li>
-            <li>If access should be granted, contact the system administrator.</li>
+            <li>Retry the request after a short interval if the operation is safe to retry.</li>
+            <li>Keep the <code>traceId</code> from the response.</li>
+            <li>Provide the trace ID, request path, and approximate time to the API support team.</li>
+            <li>Do not include passwords, access tokens, or other secrets in support requests.</li>
         </ul>
 
         <h3>Example Response</h3>
         <pre>{
-  "type": "https://omeruren.github.io/organio-docs/problems/forbidden.html",
-  "title": "Forbidden",
-  "status": 403,
-  "detail": "You do not have permission to perform this operation.",
-  "instance": "/api/admin/users",
-  "traceId": "00-..."
+  "type": "https://omeruren.github.io/organio-docs/problems/internal-server-error.html",
+  "title": "Internal Server Error",
+  "status": 500,
+  "instance": "/api/orders",
+  "traceId": "00-...",
+  "timestamp": "2026-12-30T12:00:00Z"
 }</pre>
 
         <a href="../index.html">← Back to Documentation</a>
     </main>
 </body>
 </html>
-

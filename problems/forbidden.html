@@ -1,44 +1,43 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resource Not Found | Organio API</title>
+    <title>Forbidden | Organio API</title>
     <link rel="stylesheet" href="../style.css">
 </head>
 <body>
     <header>
         <h1>Organio API</h1>
-        <p>Error Reference / Resource Not Found</p>
+        <p>Error Reference / Forbidden</p>
     </header>
     <main>
-        <h2>404 - Resource Not Found</h2>
-        <p>The requested resource could not be found. The resource may not exist, may have been deleted, or may not be available at the requested address.</p>
+        <h2>403 - Forbidden</h2>
+        <p>The server understood the request, but the authenticated user does not have permission to perform the requested operation.</p>
 
         <h3>Common Causes</h3>
         <ul>
-            <li>The requested resource ID does not exist.</li>
-            <li>The resource has been deleted or is no longer available.</li>
-            <li>The request URL or route is incorrect.</li>
-            <li>The resource is not available in the current context.</li>
+            <li>The user does not have the required role or permission.</li>
+            <li>The operation is restricted to a different user type.</li>
+            <li>The user is attempting to access a resource outside their permitted scope.</li>
+            <li>An authorization policy rejected the request.</li>
         </ul>
 
         <h3>How to Resolve</h3>
         <ul>
-            <li>Verify the request URL and route.</li>
-            <li>Check that the resource identifier is correct.</li>
-            <li>Confirm that the resource has not been deleted.</li>
-            <li>If the resource should exist, check the relevant application data.</li>
+            <li>Sign in with an account that has the required permissions.</li>
+            <li>Check the endpoint's authorization requirements.</li>
+            <li>Verify that the account has the correct role and permissions.</li>
+            <li>If access should be granted, contact the system administrator.</li>
         </ul>
 
         <h3>Example Response</h3>
         <pre>{
-  "type": "https://omeruren.github.io/organio-docs/problems/not-found.html",
-  "title": "Resource not found",
-  "status": 404,
-  "detail": "The requested resource was not found.",
-  "instance": "/api/products/123",
+  "type": "https://omeruren.github.io/organio-docs/problems/forbidden.html",
+  "title": "Forbidden",
+  "status": 403,
+  "detail": "You do not have permission to perform this operation.",
+  "instance": "/api/admin/users",
   "traceId": "00-..."
 }</pre>
 
